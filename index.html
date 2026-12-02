@@ -51,6 +51,8 @@ select{font:inherit;font-size:14px;color:var(--tx);background:#0a1226;border:1px
 </style>
 </head>
 <body>
+<style>.cr-bar{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 16px;background:rgba(5,11,26,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(130,170,255,.18);font:500 13px/1.2 Manrope,system-ui,sans-serif}.cr-bar img{height:34px;width:auto;display:block}.cr-bar a{color:#cfdcff;text-decoration:none}.cr-bar a:hover{color:#ff8a1f}.cr-foot{padding:22px 16px;text-align:center;border-top:1px solid rgba(130,170,255,.18);color:#9db0d3;font-size:12.5px}.cr-foot img{height:28px;margin-bottom:6px}.cr-foot a{color:#ff8a1f;text-decoration:none}</style>
+<div class="cr-bar"><a href="https://creaturarenders.com" aria-label="Creatura Renders"><img src="logo.png" alt="Creatura Renders"></a><a href="https://creaturarenders.com/apps.html">Más apps gratuitas →</a></div>
 <div class="head">
   <h1>Generador de materiales <em>PBR</em></h1>
   <p>Subí una textura difusa y obtené altura, normal, rugosidad, AO y metálico. Todo se procesa en tu dispositivo.</p>
@@ -389,6 +391,7 @@ function makeZip(files){
 window.__pbr={process:process,makeZip:makeZip,crc32:crc32};
 })();
 </script>
-<script src="brand.js"></script>
+
+<div class="cr-foot"><img src="logo.png" alt="Creatura Renders"><div>Esta aplicación es propiedad de <a href="https://creaturarenders.com">Creatura Renders</a> · © 2026 Todos los derechos reservados.</div></div>
 </body>
 </html>
